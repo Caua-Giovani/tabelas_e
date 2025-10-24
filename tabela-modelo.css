@@ -1,0 +1,30 @@
+
+/* A virugla (E) separa cada uma das TAG, formatando indemententemente */
+table, th, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 15px;
+    margin: 25px auto 0;
+}
+
+/* Ira substituir a formatacao anterior*/
+table{
+    width: 100%;
+}
+
+
+th{
+    background: #5001bf;
+    color: #fff;
+}
+
+/* Mais especifico, sera o TD dentro do TR do TFOOT */
+tfoot tr td{
+    text-align: center;
+    font-family: Helvetica, sans-serif;
+    font-style: italic;
+    color: #5001bf;
+}
+
+
+
